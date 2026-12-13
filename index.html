@@ -285,6 +285,7 @@ form .btn{background:#0b0b0b;color:#fff;justify-self:start}
       <label for="m">Message<textarea id="m" name="message" placeholder="We have 8 staff, email keeps going to spam and the Wi-Fi drops in the back office." required></textarea></label>
       <p class="err" id="err" role="alert"></p>
       <button class="btn" type="submit">Request my consult</button>
+      <p class="note" style="font-size:14px;opacity:.75;margin:10px 0 0">Opens your email app with your request filled in.</p>
     </form>
   </div>
 </section>
@@ -352,7 +353,11 @@ f.addEventListener('submit', ev => {
   if (!n) { err.textContent = 'Enter your name.'; $('n').focus(); return; }
   if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(e)) { err.textContent = 'Enter a valid email address.'; $('e').focus(); return; }
   if (!m) { err.textContent = 'Tell us a little about what you need.'; $('m').focus(); return; }
-  f.innerHTML = '<p class="ok">Thanks, ' + n.replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c])) + '. This is a preview, so nothing was sent yet. On the live site this form will email support@jtservices-llc.com, and our team will reply within one business day.</p>';
+  const o = $('o').value.trim(), p = $('p').value.trim(), t = $('t').value;
+  const subject = 'Consult request: ' + t + (o ? ' (' + o + ')' : '');
+  const body = 'Name: ' + n + '\nOrganization: ' + (o || '-') + '\nEmail: ' + e + '\nPhone: ' + (p || '-') + '\nTopic: ' + t + '\n\n' + m;
+  window.location.href = 'mailto:support@jtservices-llc.com?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(body);
+  f.innerHTML = '<p class="ok">Thanks, ' + n.replace(/[&<>"\']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c])) + '. Your email app should open with your request filled in. Press send and you\'ll get a confirmation with a reference number right away. If nothing opened, email <a href="mailto:support@jtservices-llc.com">support@jtservices-llc.com</a> or call (771) 254-1292.</p>';
 });
 }
 </script>
