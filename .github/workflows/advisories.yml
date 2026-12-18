@@ -1,0 +1,44 @@
+name: Update threat watch
+
+on:
+  schedule:
+    - cron: "17 */4 * * *"   # every 4 hours
+  workflow_dispatch:          # "Run workflow" button in the Actions tab
+  push:
+    branches: [main]
+    paths:
+      - scripts/fetch_advisories.py
+      - .github/workflows/advisories.yml
+
+permissions:
+  contents: write
+
+concurrency:
+  group: advisories
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Fetch CISA feeds
+        run: python scripts/fetch_advisories.py
+
+      - name: Commit if changed
+        run: |
+          if git diff --quiet -- data/advisories.json; then
+            echo "Nothing new."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/advisories.json
+          git commit -m "Update threat watch data"
+          git push
