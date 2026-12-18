@@ -9,6 +9,7 @@ If a source fails, the last good data for it is kept so the site never goes blan
 """
 import json
 import os
+import re
 import sys
 import urllib.request
 import xml.etree.ElementTree as ET
@@ -26,6 +27,8 @@ RSS_FEEDS = [
     ("Advisory", "https://www.cisa.gov/cybersecurity-advisories/cybersecurity-advisories.xml"),
 ]
 MAX_ITEMS = 6
+# Daily "CISA Adds N Known Exploited Vulnerabilities to Catalog" posts duplicate the KEV panel.
+NOISE = re.compile(r"^CISA Adds .*Known Exploited Vulnerabilit", re.I)
 UA = "jtservices-site advisories bot (+https://www.jtservices-llc.com)"
 
 
@@ -96,7 +99,7 @@ def fetch_rss():
                 date = dt.astimezone(timezone.utc).date().isoformat()
             except Exception:  # noqa: BLE001
                 date = ""
-            if title and link:
+            if title and link and not NOISE.match(title):
                 items.append({"type": kind, "title": title, "link": link, "date": date})
     if not ok:
         return None
