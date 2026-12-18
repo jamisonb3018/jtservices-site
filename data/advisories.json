@@ -1,0 +1,65 @@
+{
+ "kev": {
+  "total": 1853,
+  "added7": 28,
+  "added30": 71,
+  "recent": [
+   {
+    "cve": "CVE-2026-151754",
+    "vendor": "Barracuda Networks",
+    "product": "Email Security Gateway (ESG)",
+    "name": "Barracuda Email Security Gateway OS Command Injection Vulnerability",
+    "added": "2026-12-17",
+    "ransomware": false,
+    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-151754"
+   },
+   {
+    "cve": "CVE-2026-154269",
+    "vendor": "Drupal",
+    "product": "Core",
+    "name": "Drupal Core Missing Authorization Vulnerability",
+    "added": "2026-12-17",
+    "ransomware": false,
+    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-154269"
+   },
+   {
+    "cve": "CVE-2026-133146",
+    "vendor": "Ping Identity",
+    "product": "PingAM",
+    "name": "Ping Identity PingAM Incomplete List of Disallowed Inputs Vulnerability",
+    "added": "2026-12-17",
+    "ransomware": false,
+    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-133146"
+   },
+   {
+    "cve": "CVE-2022-32793",
+    "vendor": "Apple",
+    "product": "Multiple Products",
+    "name": "Apple Multiple Products Out-of-Bounds Write Vulnerability",
+    "added": "2026-12-16",
+    "ransomware": false,
+    "link": "https://nvd.nist.gov/vuln/detail/CVE-2022-32793"
+   },
+   {
+    "cve": "CVE-2022-26771",
+    "vendor": "Apple",
+    "product": "Multiple Products",
+    "name": "Apple Multiple Products Out-of-Bounds Write Vulnerability",
+    "added": "2026-12-16",
+    "ransomware": false,
+    "link": "https://nvd.nist.gov/vuln/detail/CVE-2022-26771"
+   },
+   {
+    "cve": "CVE-2024-3157",
+    "vendor": "Google",
+    "product": "Chromium",
+    "name": "Google Chromium Out-of-Bounds Write Vulnerability",
+    "added": "2026-12-16",
+    "ransomware": false,
+    "link": "https://nvd.nist.gov/vuln/detail/CVE-2024-3157"
+   }
+  ]
+ },
+ "alerts": [],
+ "generated": "2026-12-18T23:06:06Z"
+}
