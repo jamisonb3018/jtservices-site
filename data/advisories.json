@@ -63,40 +63,40 @@
  "alerts": [
   {
    "type": "Alert",
-   "title": "CISA Adds 10 Known Exploited Vulnerabilities to Catalog",
-   "link": "https://www.cisa.gov/news-events/alerts/2026/12/18/cisa-adds-10-known-exploited-vulnerabilities-catalog",
-   "date": "2026-12-18"
-  },
-  {
-   "type": "Alert",
-   "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
-   "link": "https://www.cisa.gov/news-events/alerts/2026/12/17/cisa-adds-three-known-exploited-vulnerabilities-catalog",
-   "date": "2026-12-17"
-  },
-  {
-   "type": "Alert",
-   "title": "CISA Adds 22 Known Exploited Vulnerabilities to Catalog",
-   "link": "https://www.cisa.gov/news-events/alerts/2026/12/16/cisa-adds-22-known-exploited-vulnerabilities-catalog",
-   "date": "2026-12-16"
-  },
-  {
-   "type": "Alert",
-   "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
-   "link": "https://www.cisa.gov/news-events/alerts/2026/12/15/cisa-adds-two-known-exploited-vulnerabilities-catalog",
-   "date": "2026-12-15"
-  },
-  {
-   "type": "Alert",
-   "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
-   "link": "https://www.cisa.gov/news-events/alerts/2026/12/11/cisa-adds-one-known-exploited-vulnerability-catalog",
-   "date": "2026-12-11"
-  },
-  {
-   "type": "Alert",
-   "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
-   "link": "https://www.cisa.gov/news-events/alerts/2026/12/10/cisa-adds-four-known-exploited-vulnerabilities-catalog",
+   "title": "Critical Vulnerabilities Impacting ASP.NET and .NET Framework Require Immediate Patching",
+   "link": "https://www.cisa.gov/news-events/alerts/2026/12/10/critical-vulnerabilities-impacting-aspnet-and-net-framework-require-immediate-patching",
    "date": "2026-12-10"
+  },
+  {
+   "type": "Alert",
+   "title": "Defending Against Malicious Use of Agentic Offensive Frameworks",
+   "link": "https://www.cisa.gov/news-events/alerts/2026/11/30/defending-against-malicious-use-agentic-offensive-frameworks",
+   "date": "2026-11-30"
+  },
+  {
+   "type": "Alert",
+   "title": "Critical Java Vulnerability Requires Immediate Patching",
+   "link": "https://www.cisa.gov/news-events/alerts/2026/11/17/critical-java-vulnerability-requires-immediate-patching",
+   "date": "2026-11-17"
+  },
+  {
+   "type": "Advisory",
+   "title": "#StopRansomware: SafePay Ransomware",
+   "link": "https://www.cisa.gov/news-events/cybersecurity-advisories/aa26-293a",
+   "date": "2026-10-19"
+  },
+  {
+   "type": "Advisory",
+   "title": "Chinese Government-linked Cyber Threat Actors Combine Automated and Hands-on Hacking Tools to Steal Sensitive Data",
+   "link": "https://www.cisa.gov/news-events/cybersecurity-advisories/aa26-281a",
+   "date": "2026-10-06"
+  },
+  {
+   "type": "Advisory",
+   "title": "China-Based Artificial Intelligence Companies Conducting Industrial-Scale Distillation Campaigns Against U.S. AI Companies",
+   "link": "https://www.cisa.gov/news-events/cybersecurity-advisories/aa26-251a",
+   "date": "2026-09-04"
   }
  ],
- "generated": "2026-12-18T23:14:10Z"
+ "generated": "2026-12-18T23:19:43Z"
 }
