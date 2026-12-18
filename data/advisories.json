@@ -1,65 +1,102 @@
 {
  "kev": {
-  "total": 1853,
-  "added7": 28,
-  "added30": 71,
+  "total": 1861,
+  "added7": 38,
+  "added30": 79,
   "recent": [
    {
-    "cve": "CVE-2026-151754",
-    "vendor": "Barracuda Networks",
-    "product": "Email Security Gateway (ESG)",
-    "name": "Barracuda Email Security Gateway OS Command Injection Vulnerability",
-    "added": "2026-12-17",
+    "cve": "CVE-2026-152070",
+    "vendor": "Acronis",
+    "product": "Acronis Backup",
+    "name": "Acronis Backup Improper Authorization Vulnerability",
+    "added": "2026-12-18",
     "ransomware": false,
-    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-151754"
+    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-152070"
    },
    {
-    "cve": "CVE-2026-154269",
-    "vendor": "Drupal",
-    "product": "Core",
-    "name": "Drupal Core Missing Authorization Vulnerability",
-    "added": "2026-12-17",
+    "cve": "CVE-2026-152079",
+    "vendor": "Acronis",
+    "product": "Acronis Backup",
+    "name": "Acronis Backup OS Command Injection Vulnerability",
+    "added": "2026-12-18",
     "ransomware": false,
-    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-154269"
+    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-152079"
    },
    {
-    "cve": "CVE-2026-133146",
-    "vendor": "Ping Identity",
-    "product": "PingAM",
-    "name": "Ping Identity PingAM Incomplete List of Disallowed Inputs Vulnerability",
-    "added": "2026-12-17",
+    "cve": "CVE-2026-146888",
+    "vendor": "Mitel",
+    "product": "MiCollab",
+    "name": "Mitel MiCollab OS Command Injection Vulnerability",
+    "added": "2026-12-18",
     "ransomware": false,
-    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-133146"
+    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-146888"
    },
    {
-    "cve": "CVE-2022-32793",
-    "vendor": "Apple",
-    "product": "Multiple Products",
-    "name": "Apple Multiple Products Out-of-Bounds Write Vulnerability",
-    "added": "2026-12-16",
+    "cve": "CVE-2026-146879",
+    "vendor": "Mitel",
+    "product": "MiCollab",
+    "name": "Mitel MiCollab Use of Hard-coded Credentials Vulnerability",
+    "added": "2026-12-18",
     "ransomware": false,
-    "link": "https://nvd.nist.gov/vuln/detail/CVE-2022-32793"
+    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-146879"
    },
    {
-    "cve": "CVE-2022-26771",
-    "vendor": "Apple",
-    "product": "Multiple Products",
-    "name": "Apple Multiple Products Out-of-Bounds Write Vulnerability",
-    "added": "2026-12-16",
+    "cve": "CVE-2026-146868",
+    "vendor": "Mitel",
+    "product": "MiCollab and MiVoice",
+    "name": "Mitel MiCollab and MiVoice Unrestricted Upload of File with Dangerous Type Vulnerability",
+    "added": "2026-12-18",
     "ransomware": false,
-    "link": "https://nvd.nist.gov/vuln/detail/CVE-2022-26771"
+    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-146868"
    },
    {
-    "cve": "CVE-2024-3157",
-    "vendor": "Google",
-    "product": "Chromium",
-    "name": "Google Chromium Out-of-Bounds Write Vulnerability",
-    "added": "2026-12-16",
+    "cve": "CVE-2026-146859",
+    "vendor": "Mitel",
+    "product": "MiCollab",
+    "name": "Mitel MiCollab OS Command Injection Vulnerability",
+    "added": "2026-12-18",
     "ransomware": false,
-    "link": "https://nvd.nist.gov/vuln/detail/CVE-2024-3157"
+    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-146859"
    }
   ]
  },
- "alerts": [],
- "generated": "2026-12-18T23:06:06Z"
+ "alerts": [
+  {
+   "type": "Alert",
+   "title": "CISA Adds 10 Known Exploited Vulnerabilities to Catalog",
+   "link": "https://www.cisa.gov/news-events/alerts/2026/12/18/cisa-adds-10-known-exploited-vulnerabilities-catalog",
+   "date": "2026-12-18"
+  },
+  {
+   "type": "Alert",
+   "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
+   "link": "https://www.cisa.gov/news-events/alerts/2026/12/17/cisa-adds-three-known-exploited-vulnerabilities-catalog",
+   "date": "2026-12-17"
+  },
+  {
+   "type": "Alert",
+   "title": "CISA Adds 22 Known Exploited Vulnerabilities to Catalog",
+   "link": "https://www.cisa.gov/news-events/alerts/2026/12/16/cisa-adds-22-known-exploited-vulnerabilities-catalog",
+   "date": "2026-12-16"
+  },
+  {
+   "type": "Alert",
+   "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
+   "link": "https://www.cisa.gov/news-events/alerts/2026/12/15/cisa-adds-two-known-exploited-vulnerabilities-catalog",
+   "date": "2026-12-15"
+  },
+  {
+   "type": "Alert",
+   "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
+   "link": "https://www.cisa.gov/news-events/alerts/2026/12/11/cisa-adds-one-known-exploited-vulnerability-catalog",
+   "date": "2026-12-11"
+  },
+  {
+   "type": "Alert",
+   "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
+   "link": "https://www.cisa.gov/news-events/alerts/2026/12/10/cisa-adds-four-known-exploited-vulnerabilities-catalog",
+   "date": "2026-12-10"
+  }
+ ],
+ "generated": "2026-12-18T23:14:10Z"
 }
