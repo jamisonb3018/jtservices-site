@@ -410,7 +410,7 @@ const services = [
   ['it','Managed IT','Day-to-day support for your staff and devices, on a flat monthly plan.',['Microsoft 365','Intune device management','Entra ID accounts','Remote monitoring','Backups with Veeam']],
   ['sec','Cybersecurity','Find the gaps before someone else does, and watch for trouble around the clock.',['Security assessments','SIEM monitoring','Phishing investigation','Staff awareness training','MFA rollout']],
   ['net','Networking','Fast, reliable Wi-Fi and wiring for new and existing offices.',['UniFi gateways and switches','Wi-Fi coverage','Office buildouts','Secure remote access','Network documentation']],
-  ['web','Websites and automation','Websites your staff can update, and workflows that take busywork off their desks.',['Squarespace sites','SharePoint','Power Automate','n8n workflows','Forms and intake']]
+  ['web','Websites and automation','Websites your staff can update, and workflows that take busywork off their desks.',['Business websites','SharePoint','Power Automate','n8n workflows','Forms and intake']]
 ];
 document.getElementById('svc').innerHTML = services.map(([k,t,d,tags]) =>
   `<article class="rv"><div class="ic"><svg viewBox="0 0 24 24">${icon[k]}</svg></div><h3>${t}</h3><p>${d}</p><ul class="tags">${tags.map(x=>`<li>${x}</li>`).join('')}</ul></article>`).join('');
