@@ -1,9 +1,27 @@
 {
  "kev": {
-  "total": 1861,
-  "added7": 37,
-  "added30": 71,
+  "total": 1863,
+  "added7": 39,
+  "added30": 73,
   "recent": [
+   {
+    "cve": "CVE-2026-138442",
+    "vendor": "ServiceNow",
+    "product": "ServiceNow AI Platform",
+    "name": "ServiceNow AI Platform Unsafe Reflection Vulnerability",
+    "added": "2026-12-22",
+    "ransomware": false,
+    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-138442"
+   },
+   {
+    "cve": "CVE-2026-145459",
+    "vendor": "Apple",
+    "product": "iOS and iPadOS",
+    "name": "Apple iOS and iPadOS SQL Injection Vulnerability",
+    "added": "2026-12-22",
+    "ransomware": false,
+    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-145459"
+   },
    {
     "cve": "CVE-2026-152070",
     "vendor": "Acronis",
@@ -39,24 +57,6 @@
     "added": "2026-12-18",
     "ransomware": false,
     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-146879"
-   },
-   {
-    "cve": "CVE-2026-146868",
-    "vendor": "Mitel",
-    "product": "MiCollab and MiVoice",
-    "name": "Mitel MiCollab and MiVoice Unrestricted Upload of File with Dangerous Type Vulnerability",
-    "added": "2026-12-18",
-    "ransomware": false,
-    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-146868"
-   },
-   {
-    "cve": "CVE-2026-146859",
-    "vendor": "Mitel",
-    "product": "MiCollab",
-    "name": "Mitel MiCollab OS Command Injection Vulnerability",
-    "added": "2026-12-18",
-    "ransomware": false,
-    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-146859"
    }
   ]
  },
@@ -98,5 +98,5 @@
    "date": "2026-09-04"
   }
  ],
- "generated": "2026-12-21T05:37:33Z"
+ "generated": "2026-12-22T19:18:43Z"
 }
