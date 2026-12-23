@@ -1,9 +1,45 @@
 {
  "kev": {
-  "total": 1863,
-  "added7": 37,
-  "added30": 73,
+  "total": 1867,
+  "added7": 41,
+  "added30": 77,
   "recent": [
+   {
+    "cve": "CVE-2026-156442",
+    "vendor": "Quantum",
+    "product": "CatDV",
+    "name": "Quantum CatDV Server Improper Neutralization of Special Elements used in an SQL Command Vulnerability",
+    "added": "2026-12-23",
+    "ransomware": false,
+    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-156442"
+   },
+   {
+    "cve": "CVE-2026-156441",
+    "vendor": "Quantum",
+    "product": "CatDV",
+    "name": "Quantum CatDV Server Missing Authentication for Critical Function Vulnerability",
+    "added": "2026-12-23",
+    "ransomware": false,
+    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-156441"
+   },
+   {
+    "cve": "CVE-2026-125615",
+    "vendor": "Six Apart",
+    "product": "Movable Type",
+    "name": "Six Apart Movable Type OS Command Injection Vulnerability",
+    "added": "2026-12-23",
+    "ransomware": false,
+    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-125615"
+   },
+   {
+    "cve": "CVE-2026-144980",
+    "vendor": "Six Apart",
+    "product": "Movable Type",
+    "name": "Six Apart Movable Type Observable Discrepancy Vulnerability",
+    "added": "2026-12-23",
+    "ransomware": false,
+    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-144980"
+   },
    {
     "cve": "CVE-2026-138442",
     "vendor": "ServiceNow",
@@ -21,42 +57,6 @@
     "added": "2026-12-22",
     "ransomware": false,
     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-145459"
-   },
-   {
-    "cve": "CVE-2026-152070",
-    "vendor": "Acronis",
-    "product": "Acronis Backup",
-    "name": "Acronis Backup Improper Authorization Vulnerability",
-    "added": "2026-12-18",
-    "ransomware": false,
-    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-152070"
-   },
-   {
-    "cve": "CVE-2026-152079",
-    "vendor": "Acronis",
-    "product": "Acronis Backup",
-    "name": "Acronis Backup OS Command Injection Vulnerability",
-    "added": "2026-12-18",
-    "ransomware": false,
-    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-152079"
-   },
-   {
-    "cve": "CVE-2026-146888",
-    "vendor": "Mitel",
-    "product": "MiCollab",
-    "name": "Mitel MiCollab OS Command Injection Vulnerability",
-    "added": "2026-12-18",
-    "ransomware": false,
-    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-146888"
-   },
-   {
-    "cve": "CVE-2026-146879",
-    "vendor": "Mitel",
-    "product": "MiCollab",
-    "name": "Mitel MiCollab Use of Hard-coded Credentials Vulnerability",
-    "added": "2026-12-18",
-    "ransomware": false,
-    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-146879"
    }
   ]
  },
@@ -98,5 +98,5 @@
    "date": "2026-09-04"
   }
  ],
- "generated": "2026-12-23T00:28:51Z"
+ "generated": "2026-12-23T18:58:42Z"
 }
