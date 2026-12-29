@@ -1,9 +1,36 @@
 {
  "kev": {
-  "total": 1867,
-  "added7": 6,
-  "added30": 59,
+  "total": 1870,
+  "added7": 9,
+  "added30": 62,
   "recent": [
+   {
+    "cve": "CVE-2026-152654",
+    "vendor": "SonicWall",
+    "product": "SMA1000 Appliances",
+    "name": "SonicWall SMA1000 Appliances Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+    "added": "2026-12-28",
+    "ransomware": false,
+    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-152654"
+   },
+   {
+    "cve": "CVE-2026-139968",
+    "vendor": "Six Apart",
+    "product": "Movable Type",
+    "name": "Six Apart Movable Type Code Injection Vulnerability",
+    "added": "2026-12-28",
+    "ransomware": false,
+    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-139968"
+   },
+   {
+    "cve": "CVE-2026-155261",
+    "vendor": "Rocket Software",
+    "product": "Rocket Terminal Emulator",
+    "name": "Rocket Software Rocket Terminal Emulator Missing Authentication for Critical Function Vulnerability",
+    "added": "2026-12-28",
+    "ransomware": false,
+    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-155261"
+   },
    {
     "cve": "CVE-2026-156442",
     "vendor": "Quantum",
@@ -30,33 +57,6 @@
     "added": "2026-12-23",
     "ransomware": false,
     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-125615"
-   },
-   {
-    "cve": "CVE-2026-144980",
-    "vendor": "Six Apart",
-    "product": "Movable Type",
-    "name": "Six Apart Movable Type Observable Discrepancy Vulnerability",
-    "added": "2026-12-23",
-    "ransomware": false,
-    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-144980"
-   },
-   {
-    "cve": "CVE-2026-138442",
-    "vendor": "ServiceNow",
-    "product": "ServiceNow AI Platform",
-    "name": "ServiceNow AI Platform Unsafe Reflection Vulnerability",
-    "added": "2026-12-22",
-    "ransomware": false,
-    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-138442"
-   },
-   {
-    "cve": "CVE-2026-145459",
-    "vendor": "Apple",
-    "product": "iOS and iPadOS",
-    "name": "Apple iOS and iPadOS SQL Injection Vulnerability",
-    "added": "2026-12-22",
-    "ransomware": false,
-    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-145459"
    }
   ]
  },
@@ -98,5 +98,5 @@
    "date": "2026-09-04"
   }
  ],
- "generated": "2026-12-28T06:26:17Z"
+ "generated": "2026-12-29T02:57:22Z"
 }
