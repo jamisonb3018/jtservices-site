@@ -1,62 +1,62 @@
 {
  "kev": {
-  "total": 1874,
-  "added7": 11,
-  "added30": 66,
+  "total": 1882,
+  "added7": 19,
+  "added30": 74,
   "recent": [
    {
-    "cve": "CVE-2026-161211",
-    "vendor": "Validator",
-    "product": "Nu.Validator",
-    "name": "Validator Nu.Validator Improper Control of Generation of Code Vulnerability",
-    "added": "2026-12-29",
+    "cve": "CVE-2026-107105",
+    "vendor": "Trellix",
+    "product": "Trellix HX Console",
+    "name": "Trellix HX Console Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+    "added": "2026-12-30",
     "ransomware": false,
-    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-161211"
+    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-107105"
    },
    {
-    "cve": "CVE-2026-52728",
-    "vendor": "pluginsGLPI",
-    "product": "GenericObject",
-    "name": "pluginsGLPI GenericObject Improper Control of Generation of Code Vulnerability",
-    "added": "2026-12-29",
+    "cve": "CVE-2026-149566",
+    "vendor": "Broadcom",
+    "product": "VMware vCenter",
+    "name": "Broadcom VMware vCenter OS Command Injection Vulnerability",
+    "added": "2026-12-30",
     "ransomware": false,
-    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-52728"
+    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-149566"
    },
    {
-    "cve": "CVE-2020-15175",
-    "vendor": "GLPI Project / Teclib",
-    "product": "GLPI",
-    "name": "Teclib GLPI Files or Directories Accessible to External Parties Vulnerability",
-    "added": "2026-12-29",
+    "cve": "CVE-2026-13403",
+    "vendor": "Trellix",
+    "product": "Trellix HX Console",
+    "name": "Trellix HX Console Server-Side Request Forgery Vulnerability",
+    "added": "2026-12-30",
     "ransomware": false,
-    "link": "https://nvd.nist.gov/vuln/detail/CVE-2020-15175"
+    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-13403"
    },
    {
-    "cve": "CVE-2026-149358",
-    "vendor": "CAREL",
-    "product": "boss Supervisors",
-    "name": "CAREL boss Supervisors Use of Weak Credentials Vulnerability",
-    "added": "2026-12-29",
+    "cve": "CVE-2026-107101",
+    "vendor": "Trellix",
+    "product": "Trellix HX Console",
+    "name": "Trellix HX Console Authentication Bypass by Spoofing Vulnerability",
+    "added": "2026-12-30",
     "ransomware": false,
-    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-149358"
+    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-107101"
    },
    {
-    "cve": "CVE-2026-152654",
-    "vendor": "SonicWall",
-    "product": "SMA1000 Appliances",
-    "name": "SonicWall SMA1000 Appliances Authentication Bypass Using an Alternate Path or Channel Vulnerability",
-    "added": "2026-12-28",
+    "cve": "CVE-2026-94182",
+    "vendor": "PaperCut",
+    "product": "PaperCut NG/MF",
+    "name": "PaperCut NG/MF Weak Authentication Vulnerability",
+    "added": "2026-12-30",
     "ransomware": false,
-    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-152654"
+    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-94182"
    },
    {
-    "cve": "CVE-2026-139968",
-    "vendor": "Six Apart",
-    "product": "Movable Type",
-    "name": "Six Apart Movable Type Code Injection Vulnerability",
-    "added": "2026-12-28",
+    "cve": "CVE-2026-160616",
+    "vendor": "PaperCut",
+    "product": "PaperCut NG/MF",
+    "name": "PaperCut NG/MF Insufficient Granularity of Access Control Vulnerability",
+    "added": "2026-12-30",
     "ransomware": false,
-    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-139968"
+    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-160616"
    }
   ]
  },
@@ -98,5 +98,5 @@
    "date": "2026-09-04"
   }
  ],
- "generated": "2026-12-30T06:21:06Z"
+ "generated": "2026-12-30T17:06:59Z"
 }
