@@ -477,7 +477,7 @@ const icon = {
   web:'<rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M8 13h3M8 16h6"/>'
 };
 const services = [
-  ['it','Managed IT','Day-to-day support for your staff and devices, on a flat monthly plan.',['Microsoft 365','Intune device management','Entra ID accounts','Remote monitoring','Backups with Veeam']],
+  ['it','Managed IT','Day-to-day support for your staff and devices, on a flat monthly plan.',['Microsoft 365','Intune device management','Entra ID accounts','Remote monitoring','Monitored backups']],
   ['sec','Cybersecurity','Find the gaps before someone else does, and watch for trouble around the clock.',['Security assessments','SIEM monitoring','Phishing investigation','Staff awareness training','MFA rollout']],
   ['net','Networking','Fast, reliable Wi-Fi and wiring for new and existing offices.',['UniFi gateways and switches','Wi-Fi coverage','Office buildouts','Secure remote access','Network documentation']],
   ['web','Websites and automation','Websites your staff can update, and workflows that take busywork off their desks.',['Business websites','SharePoint','Power Automate','n8n workflows','Forms and intake']]
@@ -522,7 +522,7 @@ document.getElementById('gets').innerHTML = [
   ['Security alerts watched','Suspicious sign-ins and threats flagged and handled.'],
   ['One number, one portal','Call (771) 254-1292 or submit a work order, for anything from a frozen laptop to an outage.']
 ].map(([b,t]) => `<li><svg viewBox="0 0 24 24"><path d="M5 12l5 5 9-10"/></svg><div><b>${b}</b><span>${t}</span></div></li>`).join('');
-document.getElementById('stack').innerHTML = ['Microsoft 365','Intune','Entra ID','SharePoint','Power Automate','UniFi','Proxmox','TrueNAS','Wazuh','Veeam','n8n'].map(x=>`<span>${x}</span>`).join('');
+document.getElementById('stack').innerHTML = ['Microsoft 365','Intune','Entra ID','SharePoint','Power Automate','UniFi','Proxmox','Wazuh','n8n'].map(x=>`<span>${x}</span>`).join('');
 document.getElementById('layers').innerHTML = [
   ['01','Accounts and sign-ins','Multi-factor sign-in for everyone, risky sign-ins flagged, old accounts closed.'],
   ['02','Email','Phishing and spoofing filters, plus help checking a suspicious message before anyone clicks.'],
