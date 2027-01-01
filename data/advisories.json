@@ -1,9 +1,18 @@
 {
  "kev": {
-  "total": 1882,
-  "added7": 15,
-  "added30": 72,
+  "total": 1883,
+  "added7": 16,
+  "added30": 73,
   "recent": [
+   {
+    "cve": "CVE-2026-160777",
+    "vendor": "Halo Service Solutions",
+    "product": "HaloPSA",
+    "name": "Halo Service Solutions HaloPSA Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+    "added": "2026-12-31",
+    "ransomware": false,
+    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-160777"
+   },
    {
     "cve": "CVE-2026-107105",
     "vendor": "Trellix",
@@ -48,15 +57,6 @@
     "added": "2026-12-30",
     "ransomware": false,
     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-94182"
-   },
-   {
-    "cve": "CVE-2026-160616",
-    "vendor": "PaperCut",
-    "product": "PaperCut NG/MF",
-    "name": "PaperCut NG/MF Insufficient Granularity of Access Control Vulnerability",
-    "added": "2026-12-30",
-    "ransomware": false,
-    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-160616"
    }
   ]
  },
@@ -98,5 +98,5 @@
    "date": "2026-09-04"
   }
  ],
- "generated": "2026-12-31T06:17:27Z"
+ "generated": "2027-01-01T01:24:21Z"
 }
